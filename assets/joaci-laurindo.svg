@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="224" viewBox="0 0 880 224" role="img" aria-labelledby="title desc">
+  <title id="title">Joaci Laurindo</title>
+  <desc id="desc">Desenvolvimento de software. Monograma JL desenhado como trilhas de um circuito.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="880" y2="224" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141F30"/>
+      <stop offset="0.62" stop-color="#101A27"/>
+      <stop offset="1" stop-color="#112B31"/>
+    </linearGradient>
+    <radialGradient id="light" cx="738" cy="90" r="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#53E4C0" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#53E4C0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#84C4C8" opacity="0.23"/>
+    </pattern>
+    <linearGradient id="ink" x1="633" y1="60" x2="816" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BDFFF0"/>
+      <stop offset="1" stop-color="#43DCB6"/>
+    </linearGradient>
+    <clipPath id="card">
+      <rect x="1" y="1" width="878" height="222" rx="22"/>
+    </clipPath>
+  </defs>
+  <style>
+    .pulse { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { animation: current-flow 2.4s 0.4s 2 ease-in-out both; }
+    }
+    @keyframes current-flow {
+      0% { stroke-dashoffset: 222; opacity: 0; }
+      15%, 75% { opacity: 0.85; }
+      100% { stroke-dashoffset: 0; opacity: 0; }
+    }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="880" height="224" fill="url(#background)"/>
+    <rect width="880" height="224" fill="url(#light)"/>
+    <path d="M574 0H880V224H548L580 192V34Z" fill="url(#dots)"/>
+    <path d="M636 0v24l-22 22v135l-43 43M832 0v30l-38 38v38M880 176h-39l-48 48" fill="none" stroke="#407276" opacity="0.45"/>
+    <path d="M0 199h81l13 13h42M853 101h27" fill="none" stroke="#5D8894" opacity="0.35"/>
+  </g>
+  <rect x="1" y="1" width="878" height="222" rx="22" fill="none" stroke="#30465D" stroke-width="2"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" letter-spacing="1.4">
+    <path d="m52 48 7 6-7 6m13 0h9" fill="none" stroke="#5DE9C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="87" y="60" fill="#A0DCCC">@joacif</text>
+  </g>
+  <text x="49" y="126" fill="#F4F8FC" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-2">Joaci Laurindo</text>
+  <text x="52" y="169" fill="#BECEDC" font-family="Segoe UI, Arial, sans-serif" font-size="24">Desenvolvimento de software</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M612 100h27l20 20v30m47-83 20-20h65m30 111h21l11-11v-27" stroke="#539C99" stroke-width="1.5"/>
+    <path d="M673 66h60m-18 0v73l-20 20h-27l-18-18m118-75v93h53" stroke="#39BBA2" stroke-width="12" opacity="0.17"/>
+    <path d="M673 66h60m-18 0v73l-20 20h-27l-18-18m118-75v93h53" stroke="url(#ink)" stroke-width="5"/>
+    <path class="pulse" d="M733 66h-18v73l-20 20h-27l-18-18" stroke="#FFFFFF" stroke-width="5" stroke-dasharray="24 198"/>
+  </g>
+  <g fill="#132831" stroke="#7FE6CC" stroke-width="2">
+    <circle cx="612" cy="100" r="4"/>
+    <circle cx="791" cy="47" r="4"/>
+    <circle cx="853" cy="120" r="4"/>
+    <circle cx="673" cy="66" r="4.5"/>
+    <circle cx="821" cy="159" r="4.5"/>
+  </g>
+</svg>

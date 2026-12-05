@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="134" viewBox="0 0 880 134" role="img" aria-labelledby="title desc">
+  <title id="title">Exemplo de rateio no FaturaX</title>
+  <desc id="desc">Uma compra de 100 reais dividida entre três pessoas fica em 33 reais e 34 centavos para uma pessoa e 33 reais e 33 centavos para cada uma das outras duas.</desc>
+  <rect x="1" y="1" width="878" height="132" rx="17" fill="#131F2D" stroke="#30465D" stroke-width="2"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="28" y="47" fill="#ABC3D2" font-size="21">Compra ÷ 3</text>
+    <text x="27" y="88" fill="#F4F8FC" font-size="33" font-weight="700">R$ 100,00</text>
+    <path d="M223 67h51m-10-10 10 10-10 10" fill="none" stroke="#89ADBE" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <rect x="301" y="29" width="172" height="76" rx="10" fill="#1B383C" stroke="#3D817A" stroke-width="2"/>
+    <rect x="486" y="29" width="172" height="76" rx="10" fill="#1C2C3B" stroke="#3C566C" stroke-width="2"/>
+    <rect x="671" y="29" width="180" height="76" rx="10" fill="#1C2C3B" stroke="#3C566C" stroke-width="2"/>
+    <g font-size="29" font-weight="700" text-anchor="middle">
+      <text x="387" y="77" fill="#AFF7E5">R$ 33,34</text>
+      <text x="572" y="77" fill="#E4EFF7">R$ 33,33</text>
+      <text x="761" y="77" fill="#E4EFF7">R$ 33,33</text>
+    </g>
+  </g>
+</svg>

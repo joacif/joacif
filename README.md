@@ -40,8 +40,6 @@ Contribuí para a persistência em CSV e para as classes de contas em um projeto
 
 ## Atividade no GitHub
 
-![Cobrinha percorrendo os quadrados do calendário de contribuições do GitHub](assets/contributions-snake.svg)
-
-![Nave disparando em direção aos quadrados do calendário de contribuições do GitHub](assets/contributions-space.svg)
+![Calendário animado de contribuições do GitHub](assets/contributions-snake.svg)
 
 [Ver calendário e histórico de contribuições ↗](https://github.com/joacif#js-contribution-activity)

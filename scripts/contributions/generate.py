@@ -9,7 +9,6 @@ SOURCE = "https://github.com/users/joacif/contributions"
 HERE = Path(__file__).resolve().parent
 OUTPUT = HERE.parent.parent / "assets"
 MONTHS = "Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez".split()
-SPACE_COLORS = ["#223743", "#34796F", "#4CB39E", "#73E2BF", "#BEFFED"]
 
 
 class CalendarParser(HTMLParser):
@@ -75,18 +74,6 @@ def snake_route(cells):
     return " ".join(path)
 
 
-def space_targets(cells):
-    targets = []
-    for _, column, row, level in cells:
-        x, y = 350 + round(8.8 * column), 54 + 9 * row
-        size = 7 if level else 4
-        inset = 0 if level else 2
-        targets.append(
-            f'<rect x="{x + inset}" y="{y + inset}" width="{size}" height="{size}" fill="{SPACE_COLORS[level]}"/>'
-        )
-    return "\n      ".join(targets)
-
-
 def render(template, replacements):
     svg = (HERE / f"{template}-template.svg").read_text(encoding="utf-8")
     for marker, value in replacements.items():
@@ -108,9 +95,7 @@ def main():
             "SNAKE_MOTION": f'offset-path: path("{route}");',
         },
     )
-    space = render("space", {"CONTRIBUTION_TARGETS": space_targets(cells)})
-    for filename, svg in (("contributions-snake.svg", snake), ("contributions-space.svg", space)):
-        (OUTPUT / filename).write_text(svg, encoding="utf-8", newline="\n")
+    (OUTPUT / "contributions-snake.svg").write_text(snake, encoding="utf-8", newline="\n")
     print(f"Calendário de {cells[0][0]} a {cells[-1][0]} renderizado.")
 
 

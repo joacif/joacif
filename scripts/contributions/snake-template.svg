@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="228" viewBox="0 0 880 228" role="img" aria-labelledby="title desc">
+  <title id="title">Cobrinha das contribuições</title>
+  <desc id="desc">Uma cobrinha atravessa o calendário de atividade visível no perfil. Os quadrados mais claros representam dias mais ativos.</desc>
+  <defs>
+    <linearGradient id="board" x1="0" y1="0" x2="880" y2="228" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141F30"/>
+      <stop offset="1" stop-color="#102630"/>
+    </linearGradient>
+    <g id="snake-head" shape-rendering="crispEdges">
+      <path d="M-8-5h3v-3H5v2h4v4h2v4H9v4H5v2H-5V5h-3Z" fill="#D0FFEE"/>
+      <path d="M4-5h3v3H4zm0 7h3v3H4z" fill="#173B42"/>
+      <path d="M10-1h5v-2h3v2h-2v2h2v2h-3V1h-5Z" fill="#FF9B8C"/>
+    </g>
+    <!-- SNAKE_ROUTE -->
+  </defs>
+  <style>
+    .level-0 { fill: #223448; }
+    .level-1 { fill: #235951; }
+    .level-2 { fill: #2A8377; }
+    .level-3 { fill: #38B49D; }
+    .level-4 { fill: #93F6D7; }
+    .month {
+      fill: #9DB7C9;
+      font: 600 12px Consolas, 'Liberation Mono', monospace;
+    }
+    .snake-moving { display: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      @supports (offset-path: path("M0 0 L1 1")) {
+        .snake-moving { display: inline; }
+        .snake-still { display: none; }
+        .snake-trail { animation: follow-route 8s linear 4 both; }
+        .snake-head-motion {
+          <!-- SNAKE_MOTION -->
+          animation: cross-calendar 8s linear 4 both;
+        }
+      }
+    }
+    @keyframes follow-route {
+      from { stroke-dashoffset: 9; }
+      to { stroke-dashoffset: -91; }
+    }
+    @keyframes cross-calendar {
+      from { offset-distance: 0%; }
+      to { offset-distance: 100%; }
+    }
+  </style>
+  <rect x="1" y="1" width="878" height="226" rx="19" fill="url(#board)" stroke="#30465D" stroke-width="2"/>
+  <path d="m42 26 6 5-6 5m11 0h9" fill="none" stroke="#5DE9C5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="73" y="38" fill="#F4F8FC" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="700">Cobrinha</text>
+  <!-- CONTRIBUTION_GRID -->
+  <g class="snake-still">
+    <path d="M135 154.5h18q5 0 5-5v-20q0-5 5-5h21q5 0 5 5v5q0 5 5 5h33.5"
+      fill="none" stroke="#102630" stroke-width="11" stroke-linecap="round"/>
+    <path d="M135 154.5h18q5 0 5-5v-20q0-5 5-5h21q5 0 5 5v5q0 5 5 5h33.5"
+      fill="none" stroke="#55EBBD" stroke-width="7" stroke-linecap="round"/>
+    <use href="#snake-head" xlink:href="#snake-head" transform="translate(227.5 139.5)"/>
+  </g>
+  <g class="snake-moving">
+    <use class="snake-trail" href="#snake-route" xlink:href="#snake-route" fill="none" stroke="#102630" stroke-width="11"
+      stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 101" stroke-dashoffset="9"/>
+    <use class="snake-trail" href="#snake-route" xlink:href="#snake-route" fill="none" stroke="#55EBBD" stroke-width="7"
+      stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 101" stroke-dashoffset="9"/>
+    <g class="snake-head-motion">
+      <use href="#snake-head" xlink:href="#snake-head"/>
+    </g>
+  </g>
+  <path d="M42 190h806" stroke="#30465D"/>
+  <g fill="#B6C9D8" font-family="Consolas, 'Liberation Mono', monospace" font-size="14">
+    <text x="42" y="212">Atividade visível no perfil</text>
+    <text x="710" y="212" text-anchor="end">Menos</text>
+    <text x="848" y="212" text-anchor="end">Mais</text>
+  </g>
+  <g>
+    <rect class="level-0" x="722" y="202" width="11" height="11" rx="2"/>
+    <rect class="level-1" x="737" y="202" width="11" height="11" rx="2"/>
+    <rect class="level-2" x="752" y="202" width="11" height="11" rx="2"/>
+    <rect class="level-3" x="767" y="202" width="11" height="11" rx="2"/>
+    <rect class="level-4" x="782" y="202" width="11" height="11" rx="2"/>
+  </g>
+</svg>

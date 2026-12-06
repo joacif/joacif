@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="218" viewBox="0 0 880 218" role="img" aria-labelledby="title description">
+  <title id="title">Nave de contribuições</title>
+  <desc id="description">Uma nave dispara feixes sobre um calendário que representa a atividade visível no perfil do GitHub.</desc>
+  <defs>
+    <linearGradient id="sky" x1="20" y1="24" x2="850" y2="202" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141F30"/>
+      <stop offset="1" stop-color="#10272F"/>
+    </linearGradient>
+    <linearGradient id="runway" x1="566" y1="149" x2="566" y2="217" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#56D8BC" stop-opacity="0"/>
+      <stop offset="1" stop-color="#56D8BC" stop-opacity="0.21"/>
+    </linearGradient>
+    <linearGradient id="hull" x1="571" y1="173" x2="607" y2="189" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ABFDE8"/>
+      <stop offset="1" stop-color="#54DAC1"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="589" cy="171" r="215" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2ED8AD" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#2ED8AD" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="surface">
+      <rect x="1" y="1" width="878" height="216" rx="21"/>
+    </clipPath>
+    <clipPath id="formation">
+      <rect x="350" y="52" width="475" height="76"/>
+    </clipPath>
+  </defs>
+  <style>
+    .shot { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .ship { animation: fly-patrol 6s 0.12s 4 both ease-in-out; }
+      .shot-left { animation: fly-shot 6s 0.84s 4 both linear; }
+      .shot-right { animation: fly-shot 6s 2.04s 4 both linear; }
+      .shot-center { animation: fly-shot 6s 3.24s 4 both linear; }
+    }
+    @keyframes fly-patrol {
+      0%, 52%, 61%, 76%, 100% { transform: translateX(0); }
+      12%, 22% { transform: translateX(-153px); }
+      32%, 41% { transform: translateX(142px); }
+      70% { transform: translateX(-35px); }
+    }
+    @keyframes fly-shot {
+      0% { transform: translateY(0); opacity: 0; }
+      1.3%, 6.5% { opacity: 1; }
+      9%, 100% { transform: translateY(-98px); opacity: 0; }
+    }
+  </style>
+  <g clip-path="url(#surface)">
+    <rect width="880" height="218" fill="url(#sky)"/>
+    <rect x="306" width="574" height="218" fill="url(#halo)"/>
+    <g fill="none" stroke="#7CABB1" stroke-width="1" opacity="0.36">
+      <path d="M327 36h14m-7-7v14m502 100h12m-6-6v12m-439-9h8m-4-4v8m371-108h8m-4-4v8"/>
+      <path d="M394 22h2m64 15h2m78-11h2m37 12h2m61-14h2m36 10h2m64 3h2m76-12h2m19 26h2m-9 75h2m-433 25h2m120-13h2m214-5h2m28 27h2m-496-31h2m-8 24h2"/>
+    </g>
+    <path d="M485 154h202l152 64H332Z" fill="url(#runway)"/>
+    <g fill="none" stroke="#4DAA9D" stroke-width="1" opacity="0.29">
+      <path d="M485 154 332 218m194-64-70 64m111-64-28 64m69-64 25 64m16-64 68 64m-30-64 152 64M459 165h254m-282 12h312m-344 14h376m-414 17h452"/>
+    </g>
+    <path d="M307 0v40l-16 16v108l16 16v38" fill="none" stroke="#375163" stroke-width="1.5"/>
+    <g clip-path="url(#formation)" shape-rendering="crispEdges">
+      <!-- CONTRIBUTION_TARGETS -->
+    </g>
+    <g class="shot shot-left" fill="#A1FFE3">
+      <rect x="434" y="148" width="4" height="16" rx="1"/>
+      <rect x="428" y="156" width="2" height="7" rx="1" opacity=".48"/>
+    </g>
+    <g class="shot shot-right" fill="#A1FFE3">
+      <rect x="729" y="148" width="4" height="16" rx="1"/>
+      <rect x="737" y="156" width="2" height="7" rx="1" opacity=".48"/>
+    </g>
+    <g class="shot shot-center" fill="#A1FFE3">
+      <rect x="587" y="148" width="4" height="16" rx="1"/>
+      <rect x="581" y="156" width="2" height="7" rx="1" opacity=".48"/>
+    </g>
+    <g class="ship">
+      <ellipse cx="589" cy="198" rx="32" ry="3" fill="#80E5C7" opacity=".15"/>
+      <path d="M586 186h6l-3 11Z" fill="#51CFB7"/>
+      <path d="M586 162h6l8 11h7l8 11-16-2-5 6h-10l-5-6-16 2 8-11h7Z" fill="url(#hull)" stroke="#B5F7E7" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M589 168l5 8-5 4-5-4Z" fill="#23394E"/>
+      <path d="M572 177h5m24 0h5" stroke="#23394E" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="878" height="216" rx="21" fill="none" stroke="#30465D" stroke-width="2"/>
+  <g fill="none" stroke="#6AE6C4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M35 43h8l4 4v8l-4 4h-8l-4-4v-8Z"/>
+    <path d="m36 53 6-4m-2 0h2v2"/>
+    <path d="M52 51h25" opacity=".48"/>
+  </g>
+  <text x="31" y="109" fill="#F4F8FC" font-family="Segoe UI, Arial, sans-serif" font-size="45" font-weight="700" letter-spacing="-1.2">Nave</text>
+  <text x="32" y="148" fill="#B8E9DD" font-family="Segoe UI, Arial, sans-serif" font-size="33" font-weight="600" letter-spacing="-0.6">de contribuições</text>
+</svg>

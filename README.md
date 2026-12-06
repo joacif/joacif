@@ -40,4 +40,8 @@ Contribuí para a persistência em CSV e para as classes de contas em um projeto
 
 ## Atividade no GitHub
 
-![Gráfico de contribuições públicas de joacif no GitHub](https://www.gitskins.com/api/section/heatmap?username=joacif&theme=github-dark)
+![Cobrinha percorrendo os quadrados do calendário de contribuições do GitHub](assets/contributions-snake.svg)
+
+![Nave disparando em direção aos quadrados do calendário de contribuições do GitHub](assets/contributions-space.svg)
+
+[Ver calendário e histórico de contribuições ↗](https://github.com/joacif#js-contribution-activity)

@@ -95,7 +95,7 @@ def main():
             "SNAKE_MOTION": f'offset-path: path("{route}");',
         },
     )
-    (OUTPUT / "contributions-snake.svg").write_text(snake, encoding="utf-8", newline="\n")
+    (OUTPUT / "contributions.svg").write_text(snake, encoding="utf-8", newline="\n")
     print(f"Calendário de {cells[0][0]} a {cells[-1][0]} renderizado.")
 
 

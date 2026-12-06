@@ -28,7 +28,7 @@ jobs:
         run: python3 scripts/contributions/generate.py
       - name: Publicar se houver mudanças
         run: |
-          git add -- assets/contributions-snake.svg
+          git add -- assets/contributions.svg
           if git diff --cached --quiet; then
             exit 0
           fi

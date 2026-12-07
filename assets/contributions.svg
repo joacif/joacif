@@ -412,6 +412,7 @@
       <rect class="level-0" x="807" y="149" width="11" height="11" rx="2"/>
       <rect class="level-3" x="807" y="164" width="11" height="11" rx="2"/>
       <rect class="level-0" x="822" y="74" width="11" height="11" rx="2"/>
+      <rect class="level-0" x="822" y="89" width="11" height="11" rx="2"/>
       <text class="month" x="87" y="63">Jan</text>
       <text class="month" x="162" y="63">Fev</text>
       <text class="month" x="222" y="63">Mar</text>

@@ -6,13 +6,19 @@ Estudo **Ciência da Computação na UFAPE** e busco **estágio em desenvolvimen
 
 ## Projetos
 
-### FaturaX
+### FaturaX · Carbono
 
-Criei um app para quem compartilha compras no cartão. O FaturaX calcula a fatura a partir do dia de fechamento e distribui compras e parcelas com precisão de centavo. Tem autenticação e modo visitante offline.
+Criei o **FaturaX** para resolver uma dúvida de quem divide compras no cartão. Quanto da fatura é meu e quanto ainda tenho a receber?
 
-![Exemplo de rateio no FaturaX. Uma compra de R$ 100,00 é dividida em R$ 33,34, R$ 33,33 e R$ 33,33.](assets/faturax-rateio.svg)
+Na versão Carbono, posso cadastrar uma compra antiga pela parcela que aparece no extrato, atribuir o valor inteiro a outra pessoa ou dividir por valor, percentual ou em partes iguais. O painel separa o pagamento ao banco dos reembolsos, inclusive os parciais.
 
-[Ver código do FaturaX ↗](https://github.com/joacif/faturax) · React, TypeScript, Tailwind CSS e Supabase
+[![Exemplo do FaturaX. Na quinta parcela de R$ 120, minha parte é R$ 40. Já recebi R$ 40 e ainda faltam R$ 40.](assets/faturax-carbono.svg)](https://faturax.vercel.app/)
+
+Implementei o rateio em centavos, o isolamento dos dados por usuário no PostgreSQL e testes automatizados de cálculos, banco e navegação. O GitHub Actions executa esses testes a cada atualização.
+
+**[Testar sem criar conta ↗](https://faturax.vercel.app/)** · [Ver código e documentação ↗](https://github.com/joacif/faturax) · [Acompanhar os testes ↗](https://github.com/joacif/faturax/actions/workflows/quality.yml)
+
+React · TypeScript · Tailwind CSS · Supabase · PostgreSQL · Playwright
 
 ### Reserva de Laboratórios e Equipamentos
 
@@ -36,7 +42,7 @@ Contribuí para a persistência em CSV e para as classes de contas em um projeto
 
 - **Front-end** · React, TypeScript, Tailwind CSS
 - **Back-end e dados** · Java, Spring Boot, PostgreSQL, Supabase
-- **Testes e ferramentas** · JUnit, Git, Docker
+- **Testes e ferramentas** · JUnit, Playwright, GitHub Actions, Git, Docker
 
 ## Atividade no GitHub
 

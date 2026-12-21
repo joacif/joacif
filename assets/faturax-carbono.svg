@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 186" width="880" height="186" role="img" aria-labelledby="title desc">
+  <title id="title">FaturaX Carbono · Fatura de dezembro</title>
+  <desc id="desc">Compra de R$ 1.200 em agosto. A quinta de dez parcelas é de R$ 120. O titular e mais duas pessoas pagam R$ 40 cada. Uma já reembolsou a sua parte.</desc>
+  <defs>
+    <linearGradient id="metal" x2="1" y2="1">
+      <stop stop-color="#434345"/><stop offset=".64" stop-color="#19191a"/><stop offset="1" stop-color="#303030"/>
+    </linearGradient>
+    <pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+      <path d="M0 0V5" stroke="#e6c892" opacity=".38"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="878" height="184" rx="20" fill="#101011" stroke="#333336"/>
+  <rect x="20" y="18" width="276" height="150" rx="16" fill="url(#metal)" stroke="#555"/>
+  <path d="M192 18H280Q296 18 296 34V152Q296 168 280 168H263Z" fill="url(#lines)"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#faf9f7">
+    <text x="39" y="51" font-size="21" font-weight="bold">Fatura<tspan fill="#e6c892">X</tspan></text>
+    <text x="39" y="109" fill="#d2d1cf" font-size="16">Agosto · 10 parcelas</text>
+    <text x="39" y="143" font-size="29" font-weight="bold">R$ 1.200,00</text>
+    <text x="330" y="52" font-size="20">Dezembro · Parcela 5 de 10</text>
+    <text x="847" y="52" text-anchor="end" font-weight="bold" font-size="24">R$ 120,00</text>
+    <path d="M330 79H499M504 79H673M678 79H847" stroke-width="5" stroke="#777"/>
+    <path d="M330 79H499" stroke-width="5" stroke="#e6c892"/>
+    <path d="M678 79H847" stroke-width="5" stroke="#48484a"/>
+    <g fill="#c2c1c5" font-size="16">
+      <text x="330" y="117">Minha parte</text><text x="504" y="117">Recebido</text><text x="678" y="117">A receber</text>
+    </g>
+    <g font-weight="bold" font-size="22">
+      <text x="330" y="147">R$ 40,00</text><text x="504" y="147">R$ 40,00</text><text x="678" y="147" fill="#e6c892">R$ 40,00</text>
+    </g>
+  </g>
+</svg>
